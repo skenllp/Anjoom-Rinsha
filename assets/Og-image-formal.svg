@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#230407"/>
+      <stop offset="0.55" stop-color="#610811"/>
+      <stop offset="1" stop-color="#38050a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a98242"/>
+      <stop offset="0.5" stop-color="#ecd8a4"/>
+      <stop offset="1" stop-color="#a98242"/>
+    </linearGradient>
+    <pattern id="geometry" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M40 8L72 40L40 72L8 40Z M40 18L62 40L40 62L18 40Z"
+            fill="none" stroke="#d7bc7a" stroke-opacity=".12" stroke-width="1"/>
+      <circle cx="40" cy="40" r="3" fill="#d7bc7a" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <rect width="1200" height="630" fill="url(#geometry)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="2" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <rect x="42" y="42" width="1116" height="546" rx="2" fill="none" stroke="#d7bc7a" stroke-opacity=".7" stroke-width="1"/>
+
+  <g fill="#d7bc7a" opacity=".9">
+    <path d="M28 28h46v3H31v43h-3z"/>
+    <path d="M1172 28v46h-3V31h-43v-3z"/>
+    <path d="M28 602h46v-3H31v-43h-3z"/>
+    <path d="M1172 602v-46h-3v43h-43v3z"/>
+  </g>
+
+  <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="118" fill="#f1dfb5" font-size="34" letter-spacing="12">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</text>
+
+    <g fill="none" stroke="#d7bc7a" stroke-width="1">
+      <line x1="420" y1="155" x2="535" y2="155"/>
+      <line x1="665" y1="155" x2="780" y2="155"/>
+      <path d="M600 149l6 6-6 6-6-6z" fill="#d7bc7a"/>
+    </g>
+
+    <text x="600" y="205" fill="#ecdba9" font-size="24" letter-spacing="10">NIKAH &amp; SANGEET</text>
+    <text x="600" y="320" fill="#fff9eb" font-size="74" letter-spacing="2">Anjoom Irshad</text>
+    <text x="600" y="386" fill="#e6c989" font-size="38" font-style="italic">&amp;</text>
+    <text x="600" y="468" fill="#fff9eb" font-size="74" letter-spacing="2">Rinsha Pulikkal</text>
+
+    <g fill="none" stroke="#d7bc7a" stroke-width="1">
+      <line x1="390" y1="508" x2="510" y2="508"/>
+      <line x1="690" y1="508" x2="810" y2="508"/>
+    </g>
+    <text x="600" y="516" fill="#ecdba9" font-size="22" letter-spacing="7">26 &amp; 27 DECEMBER 2026</text>
+  </g>
+</svg>
